@@ -2,6 +2,11 @@
 
 A machine learning project that uses BERT (Bidirectional Encoder Representations from Transformers) to classify text messages as spam or not spam. The project includes a trained model and a Streamlit web application for real-time predictions.
 
+<img width="748" height="525" alt="Screenshot 2025-09-01 202146" src="https://github.com/user-attachments/assets/85eecabe-9675-4078-be77-02a9643af3cd" />
+
+<img width="743" height="517" alt="Screenshot 2025-09-01 202433" src="https://github.com/user-attachments/assets/6093b0f6-c6ea-471c-8e28-418ecbc20ac4" />
+
+
 ## Features
 
 - **BERT-based Classification**: Uses pre-trained BERT model for high-accuracy text classification
