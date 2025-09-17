@@ -7,8 +7,8 @@ A machine learning project that uses BERT (Bidirectional Encoder Representations
 
 - **BERT-based Classification**: Uses pre-trained BERT model for high-accuracy text classification
 - **Interactive Web App**: Streamlit-based user interface for easy testing
-- **Model Training**: Complete training pipeline with data preprocessing and evaluation
-- **Performance Metrics**: Comprehensive evaluation with precision, recall, and F1-score
+- **Model Training**: a tensorflow model with a keras dropout layer and a sigmoid activation layer, trained the model on training data.
+- **Performance Metrics**: performed well on test data with 0.91 accuracy and 0.91 f1 score and precision.
 
 ## Project Structure
 
